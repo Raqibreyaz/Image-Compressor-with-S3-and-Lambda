@@ -1,0 +1,6 @@
+issues:
+  issue: IAM issues causing lambda couldnt access the buckets and objects
+  fix: assigned permissions to the lambda role to access the necessary buckets by creating a custom IAM policy and attached it to the lambda's role
+
+  issue: file storage issues causing lambda couldnt store file more than a mb
+  fix: actually lambda was having only 3 second timeout, so downloading and processing a bit large file increases time, causing lambda to shutdown in mid
